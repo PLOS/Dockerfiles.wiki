@@ -1,11 +1,12 @@
+To bring up a minimal Ambra stack, do the following:
+
 * Install Docker ([see envoy requirements section only](https://github.com/PLOS/Dockerfiles/tree/develop/envoy#requirements))
 
 * Fetch the sample themes and bring up the basic stack
 
-      mkdir $HOME/ambra_demo
-      wget -O - https://plos.github.io/ambraproject/example/themes.tar.gz | tar xz -C $HOME/ambra_demo
       git clone git@github.com:PLOS/Dockerfiles.git
       cd Dockerfiles
+      themes/fetch.sh
       ./nv stack ambra_minimal
 
   Wait a minute or two until you see the messages that Wombat is starting up.
@@ -15,7 +16,7 @@
       ./nv stack ambra_minimal ps
 
   For example you can visit the Wombat frontend via
-  http://localhost:8082
+  http://localhost:8015
 
   If you are not using Linux, Docker is probably running through docker-machine, and instead of visiting localhost, you would use your docker host IP.
 
