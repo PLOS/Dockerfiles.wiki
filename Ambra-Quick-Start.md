@@ -20,6 +20,14 @@ To bring up a minimal Ambra stack, do the following:
 
   If you are not using Linux, Docker is probably running through docker-machine, and instead of visiting localhost, you would use your docker host IP.
 
+* Ingest an article in rhino
+
+      curl -X POST --form "archive=@tests/test_data/demo/pone.0153419.zip" localhost:8006/articles
+      curl -X POST localhost:8006/articles/10.1371++journal.pone.0153419/revisions?ingestion=1
+   
+  See the article rendered in wombat
+  http://localhost:8015/article?id=10.1371/journal.pone.0153419
+
 
 ## Doing more (the not so quick start)
 
