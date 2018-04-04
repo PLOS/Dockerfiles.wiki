@@ -6,7 +6,8 @@ To bring up a minimal Ambra stack, do the following:
 
       git clone https://github.com/PLOS/Dockerfiles.git
       cd Dockerfiles
-      themes/fetch.sh
+      git checkout master
+      themes/fetch.sh minimal
       ./nv stack ambra_minimal
 
   Wait a minute or two until you see the messages that Wombat is starting up.
