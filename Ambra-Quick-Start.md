@@ -4,9 +4,8 @@ To bring up a minimal Ambra stack, do the following:
 
 * Fetch the sample themes and bring up the basic stack
 
-      git clone https://github.com/PLOS/Dockerfiles.git
+      git clone -b master https://github.com/PLOS/Dockerfiles.git
       cd Dockerfiles
-      git checkout master
       themes/fetch.sh minimal
       ./nv stack ambra_minimal
 
